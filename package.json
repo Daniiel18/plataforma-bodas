@@ -68,7 +68,7 @@
     "@types/web-push": "^3.6.4",
     "eslint": "^10",
     "eslint-config-next": "16.4.6",
-    "postgres": "^3.4.9",
+    "postgres": "^4.1.1",
     "prettier": "^3.9.10",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "qrcode": "^1.5.4",
